@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Punjab Scheme Portal | پنجاب فلاحی اسکیموں کا پورٹل</title>
+    <meta name="description" content="Information about Punjab Government Welfare Schemes under Maryam Nawaz.">
+    <link rel="stylesheet" href="index.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Arabic:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="lang-ur">
+    <header>
+        <div class="container">
+            <nav id="main-nav">
+                <a href="index.html" class="logo-area">
+                    <img src="punjab_scheme_portal_logo.png" alt="Punjab Logo" id="site-logo">
+                    <div class="logo-text" id="site-title">Punjab Scheme Portal</div>
+                </a>
+
+                <ul class="nav-links">
+                    <li><a href="#home" data-translate="nav_home">ہوم</a></li>
+                    <li><a href="#schemes" data-translate="nav_schemes">اسکیمیں</a></li>
+                    <li><a href="#about" data-translate="nav_about">ہمارے بارے میں</a></li>
+                    <li><a href="#contact" data-translate="nav_contact">رابطہ کریں</a></li>
+                </ul>
+
+                <button id="lang-toggle" class="lang-toggle">
+                    <i class="fas fa-language"></i>
+                    <span id="lang-text" data-translate="toggle_btn">English Translator</span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="container">
+                <!-- News Ticker -->
+                <div class="news-ticker">
+                    <span class="ticker-label" data-translate="latest_update">تازہ ترین اپ ڈیٹ:</span>
+                    <marquee behavior="scroll" direction="right" id="update-ticker">
+                        وزیراعلیٰ پنجاب مریم نواز کا نوجوانوں کے لیے 'لیپ ٹاپ اسکیم' کو دوبارہ شروع کرنے کا اعلان...
+                        اپنی چھت اپنا گھر اسکیم کی رجسٹریشن شروع ہو گئی ہے...
+                    </marquee>
+                </div>
+
+                <h1 id="hero-title" data-translate="hero_title">پنجاب حکومت کی تمام فلاحی اسکیموں کا پورٹل</h1>
+                <p class="subtitle-ur" id="hero-subtitle" data-translate="hero_subtitle">پنجاب حکومت کی تمام فلاحی
+                    اسکیموں کی مکمل معلومات ایک جگہ</p>
+
+                <div class="search-container">
+                    <i class="fas fa-search search-icon"></i>
+                    <input type="text" id="search-input" class="search-input" placeholder="اسکیم کا نام تلاش کریں..."
+                        data-translate-placeholder="search_placeholder">
+                </div>
+
+                <!-- Live Sync Indicator -->
+                <div class="sync-status" id="sync-status">
+                    <i class="fas fa-circle-notch fa-spin"></i> <span data-translate="syncing">ڈیٹا سنکرونائز ہو رہا
+                        ہے...</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="container" id="schemes">
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all" data-translate="filter_all">تمام اسکیمیں</button>
+                <button class="filter-btn" data-filter="active" data-translate="filter_active">فعال</button>
+                <button class="filter-btn" data-filter="closed" data-translate="filter_closed">بند</button>
+            </div>
+
+            <div id="schemes-grid" class="schemes-grid">
+                <!-- Schemes will be loaded dynamically via JS -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4 data-translate="footer_about_title">پنجاب اسکیم پورٹل</h4>
+                    <p data-translate="footer_about_text">پنجاب حکومت کی جانب سے عوام کی فلاح و بہبود کے لیے شروع کیے
+                        گئے منصوبوں کی آگاہی کا سرکاری پلیٹ فارم۔</p>
+                </div>
+                <div class="footer-col">
+                    <h4 data-translate="footer_links_title">فوری روابط</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" data-translate="nav_home">ہوم</a></li>
+                        <li><a href="#" data-translate="footer_privacy">پرائیویسی پالیسی</a></li>
+                        <li><a href="#" data-translate="footer_disclaimer">ڈس کلیمر</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 data-translate="footer_contact_title">رابطہ معلومات</h4>
+                    <p><i class="fas fa-phone"></i> 0800-12345</p>
+                    <p><i class="fas fa-envelope"></i> info@punjab.gov.pk</p>
+                    <div class="social-links">
+                        <a href="#" class="social-btn"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-btn"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-btn"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Punjab Scheme Portal. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Templates -->
+    <template id="scheme-card-template">
+        <div class="scheme-card" data-category="">
+            <div>
+                <span class="status-badge"></span>
+                <h3 class="scheme-name"></h3>
+                <p class="scheme-desc"></p>
+            </div>
+            <div class="card-footer">
+                <span class="launch-date"></span>
+                <a href="#" class="view-btn" data-translate="view_details">تفصیل دیکھیں</a>
+            </div>
+        </div>
+    </template>
+
+    <!-- Scheme Detail Modal/Overlay (Optional, but let's use a separate page logic as requested) -->
+
+    <script src="data/schemes.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
